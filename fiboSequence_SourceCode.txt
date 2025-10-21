@@ -1,0 +1,40 @@
+#Fibonacci sequence shell script.
+
+#!/bin/bash
+# Script de tinh N so Fibonacci dau tien
+# Ten: Luong Khuong Duy
+# MSSV: SE201411
+
+# Yeu cau nguoi dung nhap vao mot so
+echo "Ban muon tinh bao nhieu so trong day Fibonacci?"
+read n
+
+# Khoi tao hai so dau tien cua day
+a=0
+b=1
+
+# Bien dem
+i=0
+
+echo "Day $n so Fibonacci dau tien la:"
+
+# Vong lap while de tinh toan va in ra day so
+while [ $i -lt $n ]
+do
+  # In ra so hien tai (bien 'a')
+  echo -n "$a "
+  
+  # Tinh so Fibonacci tiep theo
+  fn=$((a + b))
+  
+  # Cap nhat gia tri cho vong lap tiep theo
+  a=$b
+  b=$fn
+  
+  # Tang bien dem
+  i=$((i + 1))
+done
+
+# In mot dong moi de ket thuc cho gon gang
+echo 
+exit 0
